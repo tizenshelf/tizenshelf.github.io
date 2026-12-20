@@ -1,12 +1,22 @@
 # tizenshelf.github.io
 
-The root of `tizenshelf.github.io`: a short page that leads to the
-[TizenShelf website](https://tizenshelf.github.io/tizenshelf/), `robots.txt`,
-and a sitemap index that points at the sitemaps of the
-[store's website](https://github.com/tizenshelf/tizenshelf/tree/main/site) and
-the [catalog's page](https://github.com/tizenshelf/tizenshelf-catalog). Those
-sites stay in their own repositories; this one holds only what must live at
-the root of the address.
+The root of the address `tizenshelf.github.io`. It holds only what must be
+at the root:
 
-TizenShelf is an open-source app store for Samsung TVs. Not affiliated with
-Samsung. Licence: GPL-3.0-only.
+| File                     | What it does                                                   |
+| ------------------------ | -------------------------------------------------------------- |
+| `index.html`, `404.html` | A short page that leads to the TizenShelf website.             |
+| `robots.txt`             | Tells search engines where the sitemap index is.               |
+| `sitemap.xml`            | The sitemap index. It points at the sitemaps of the two sites. |
+
+The sites are made in their own repositories: the
+[TizenShelf website](https://tizenshelf.github.io/tizenshelf/) in
+[tizenshelf](https://github.com/tizenshelf/tizenshelf/tree/main/site), and
+the [catalog's page](https://tizenshelf.github.io/tizenshelf-catalog/) in
+[tizenshelf-catalog](https://github.com/tizenshelf/tizenshelf-catalog).
+
+TizenShelf is a free, open-source app store for Samsung TVs.
+
+## Licence
+
+GPL-3.0-only ([LICENSE](LICENSE)). Not affiliated with Samsung.
