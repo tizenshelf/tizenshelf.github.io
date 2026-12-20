@@ -3,11 +3,12 @@
 The root of the address `tizenshelf.github.io`. It holds only what must be
 at the root:
 
-| File                     | What it does                                                   |
-| ------------------------ | -------------------------------------------------------------- |
-| `index.html`, `404.html` | A short page that leads to the TizenShelf website.             |
-| `robots.txt`             | Tells search engines where the sitemap index is.               |
-| `sitemap.xml`            | The sitemap index. It points at the sitemaps of the two sites. |
+| File                     | What it does                                                            |
+| ------------------------ | ----------------------------------------------------------------------- |
+| `index.html`, `404.html` | A short page that leads to the TizenShelf website.                      |
+| `robots.txt`             | Tells search engines where the sitemap index is.                        |
+| `sitemap.xml`            | The sitemap index. It points at the sitemaps of the two sites.          |
+| `<32 letters>.txt`       | The public key of IndexNow: Bing and others take new addresses with it. |
 
 The sites are made in their own repositories: the
 [TizenShelf website](https://tizenshelf.github.io/tizenshelf/) in
